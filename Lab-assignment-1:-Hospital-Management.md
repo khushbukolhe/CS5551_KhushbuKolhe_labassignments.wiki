@@ -9,12 +9,12 @@ After UML class diagram, to submit it a repository in Github was created.Later c
 Created a board, 3 iterations, at least 5 tasks and the burndown graph using Zen hub plugin. Following are the 3 burndown graphs for the three increments.
 
 # Increment1
-![Increment1 image](CS5551_KhushbuKolhe_labassignments/Lab 1/Documentation/KhushbuKolhe_Increment1.png)
+![Increment1 image](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%201/Documentation/KhushbuKolhe_Increment1.png)
 
 # Increment2
-![Increment2](CS5551_KhushbuKolhe_labassignments/Lab 1/Documentation/KhushbuKolhe_Increment2.png)
+![Increment2](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%201/Documentation/KhushbuKolhe_Increment2.png)
 
 # Increment3
-![Increment3](CS5551_KhushbuKolhe_labassignments/Lab 1/Documentation/KhushbuKolhe_Increment3.png)
+![Increment3](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%201/Documentation/KhushbuKolhe_Increment3.png)
 
 
