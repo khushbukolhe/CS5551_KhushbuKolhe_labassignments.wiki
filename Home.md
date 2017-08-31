@@ -1,6 +1,6 @@
 # Welcome to the Lab Assignments wiki!
 
-# ASE Lab Assignments (CS5551-2017 Spring)
+# ASE Lab Assignments 
 
 
 * Name: Khushbu Kolhe
