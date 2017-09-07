@@ -20,7 +20,7 @@ Designing wireframes, creating webpages using front end technologies: HTML5, CSS
 
 The web application tells the traffic about a location selected and shows it on the map.
  
-#Traffic App  
+# Traffic App  
 ### Main Page:
 The users first page is the main page. On the top there are two buttons Login and Registration. On selection of any button user is navigated to home page .The rest of the page consists of media controls like mp4 video, youtube video, audio.
 ![Fifth wiki](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab2/Documentation/TrafficWebApp/KhushbuKolhe-TrafficAppScreen_MainPage.png)
