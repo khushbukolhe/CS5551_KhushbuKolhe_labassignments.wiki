@@ -31,7 +31,7 @@ The username and password here is mandatory and after logging in the user is rou
 
 ### Registration page:
 The username and password here is mandatory and after logging in the user is routed to the home page. 
-![Eleventh wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab2/Documentation/TrafficWebApp/KhushbuKolhe-TrafficApp_LoginPage.png)
+![Eleventh wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab2/Documentation/TrafficWebApp/KhushbuKolhe-TrafficApp_RegistrationPage.png)
 
 ### Home page(Just after the user logs in) -Screenshot 1
 As the user logs in the ,users current location with its traffic condition is shown.
