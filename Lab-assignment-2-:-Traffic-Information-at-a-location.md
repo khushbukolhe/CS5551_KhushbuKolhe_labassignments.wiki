@@ -3,18 +3,18 @@ Designing wireframes, creating webpages using front end technologies: HTML5, CSS
 
 ### Login Wireframe:-
 
-![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
+![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab2/Documentation/WireFrames/LoginPage_WireFrames.png)
 
 ### Registration/Sign up Wireframe:-
-![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
+![Second wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab2/Documentation/WireFrames/RegistrationPage_Wireframes.png)
 
 
 ### Homepage Wireframe:-
-![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
+![Third wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab2/Documentation/WireFrames/HomePage_Wireframes.png)
 
 
 ### Main Page Wireframe:-
-![First wiki pic](https://github.com/khushbukolhe/ASEdemo/blob/master/Lab%201/Documentation/myfirstwikipic.png)
+![Fourth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab2/Documentation/WireFrames/MainPage_Wireframes.png)
 
 
 
