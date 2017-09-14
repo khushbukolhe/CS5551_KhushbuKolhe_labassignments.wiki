@@ -32,6 +32,10 @@ On entering the credentials, the user’s Facebook name and Facebook display pic
 On entering the credentials, the user’s gmail account name and display picture will be displayed. At the same time a “HOME” button will be visible which will navigate the user to the main page. Once the user is logged in through google accounts, the logout button for google account will also be displayed. On clicking this button user will be logged out of the account. User can logout of google account  or can continue with the app on clicking the Home Button. 
 ![Eleventh wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab2/Documentation/TrafficWebApp/KhushbuKolhe-TrafficApp_RegistrationPage.png)
 
+### Google and FaceBook Logged in: 
+User can login through both the accounts simultaneously. Log out buttons for both are displayed for individual logout workflows. Button for Home is enabled even if one of the account is logged in.  
+![Twelfth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab2/Documentation/TrafficWebApp/KhushbuKolhe-TrafficApp_RegistrationPage.png)
+
 ### Home page(Just after the user logs in) -Screenshot 1
 As the user logs into the home page, he will see a translator in the first part. On the left side there is an input text box and on right side there is the translated text box.
 In between these two boxes there is a dropdown list to select a language . Below the drop down list there is button which will translate the input text into selected language.
