@@ -22,7 +22,7 @@ On clicking “Continue with Facebook“ button a Facebook login pop up will app
  
 ### FaceBook Login: Screenshot 2
 On entering the credentials, the user’s Facebook name and Facebook display picture will be displayed. At the same time a “HOME” button will be visible which will navigate the user to the main page. Once the user is logged in through Facebook, the logout button for Facebook will also be displayed. On clicking this button user will be logged out of the Facebook. User can logout of Facebook  or can continue with the app on clicking the Home Button.
-![Fifth wiki](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%203/Documentation/KhusbuKolhe_OAuthIndex_FacebookLoggedIn.png)
+![Fifth wiki](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%203/Documentation/KhushbuKolhe_OAuthIndex_FacebookLoggedIn.png)
                     
 ### Google Login: Screenshot 1
  On clicking the sign in with google button, a google login pop up will appear asking for account’s credentials.
