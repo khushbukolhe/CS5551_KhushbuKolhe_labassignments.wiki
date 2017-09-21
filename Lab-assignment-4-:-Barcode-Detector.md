@@ -1,22 +1,22 @@
 #  Barcode Detector Application 
 Creating Android Application using Android Studio, Barcode Detector API , Google Sign In api for OAuth login:
 
-This Android app is Barcode Detector app . The user selects an image from the phone gallery and can get the code of that particular barcode. At the time of registration users information such as username,email and password are stored using shared preferences and are used at the time of login.
+This Android app is Barcode Detector app . The user selects an image from the phone gallery and can get the code of that particular barcode. At the time of registration users information such as username, email and password are collected and stored using SharedPreferences and are accessed while authentication on the login page.This allows users to return back to the app and login without registering again and again. A cheap alternative for using databased for login credentials for now. 
 
 ### Login Page : 
- As soon as the user logs in , login page will be displayed. If user is a first time user then he/she can register first by clicking on the “No Account? Register Now.”. Or else user can choose to login using google account. If user already has a user name then user can login using the credentials. 
+ As soon as app starts, login page will be displayed. If user is a first time user then he/she has to register first by clicking on the “No Account? Register.”. Or else user can choose to login using facebook account. If user already has a user name then user can login using the credentials. 
 
 ![A wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%204/Documentation/KhushbuKolhe_BarcodeDetector_LoginCleared.png)
 
 ![B wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%204/Documentation/KhushbuKolhe_BarcodeDetector_LoginScreen.png)
 
 ### Login Page : Facebook OAuth Login
-The user can login using Facebook as well. After login the user is navigated to the Barcode Detector activity screen.
+The user can login using Facebook . After login the user is navigated to the Barcode Detector activity screen.
 
 ![FBLogin wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%204/Documentation/KhushbuKolhe_BarcodeDetector_FBLogin1.png)
 
 ### Login Page : Facebook OAuth Logout
-The user can logout using Facebook as well. To logout the user has to come back to the main page and can log out of the Facebook.
+The user can logout using Facebook . To logout the user has to come back to the main page and can log out of the Facebook.
 
 ![FBLogut wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%204/Documentation/KhushbuKolhe_BarcodeDetector_FBLogout.png)
 
@@ -26,7 +26,7 @@ If user selects to create an account he is then directed to registration page. O
 
 
 ### Registration page: (screen shot 2)
-If the user doesn’t enter the correct password both the time an error message pops up. 
+If the user doesn’t enter the correct password both  at places an error message pops up. 
 ![RegBad wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%204/Documentation/KhushbuKolhe_BarcodeDetector_RegScreenPassMismatch.png)
 
 
