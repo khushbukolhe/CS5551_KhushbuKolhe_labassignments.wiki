@@ -1,5 +1,5 @@
 #  Barcode Detector Application 
-Creating Android Application using Android Studio, Barcode Detector API , Google Sign In api for OAuth login:
+Creating Android Application using Android Studio, Barcode Detector API , Facebook Sign In api for OAuth login:
 
 This Android app is Barcode Detector app . The user selects an image from the phone gallery and can get the code of that particular barcode. At the time of registration users information such as username, email and password are collected and stored using SharedPreferences and are accessed while authentication on the login page.This allows users to return back to the app and login without registering again and again. A cheap alternative for using databased for login credentials for now. 
 
