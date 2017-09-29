@@ -1,6 +1,6 @@
 #  Know Your Image 
 
-Khushbu Kolhe
+Khushbu Kolhe.
 Class Id: 20
 
 Created Android Application using Android Studio, Clarifai API, Walmart Search API.
