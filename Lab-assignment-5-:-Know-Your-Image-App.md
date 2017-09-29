@@ -33,13 +33,14 @@ When the user selects  the image from the gallery, the selected image is shown o
 
 ### Image Detection page :
 On this page, along with image, a predicted list of items in the  image is displayed along with its probability into two columns. For this I have used a list view. The response from the Clarifai API is in JSON format which I bind to the list view using custom adaptor which extends from base adaptor.  The first column is the items of the image and second column is the probability of those items in that image. 
+
 ![seventh wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial4_PredictPage.png)
 
 ### Image Detection page : 
 
 Now next the user will select the item of his/her choice from the list and search that item at Walmart. When the user clicks on any of the item ,"Search in Walmart” button is enabled. On clicking this button the user is navigated to the next page.
 
-![sixth wiki](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial4_PredicPage_ItemSelected.png)
+![sixth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial4_PredicPage_ItemSelected.png)
 
 ### Walmart product page: 
 Once the user selects an item from the list on the previous page, on this page he/she will be shown the list of products related to the selected search string at Walmart. An image, product Id, original price ,discounted price and description of each item is shown. Here to show the thumbnail images I have used the picasso library.  
