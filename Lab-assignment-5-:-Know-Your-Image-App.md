@@ -1,8 +1,8 @@
 #  Know Your Image 
-Creating Android Application using Android Studio, Clarify Api, Walmart Api.
+Created Android Application using Android Studio, Clarify Api, Walmart Api.
 Used wireframes for design.
 
-The  Android app is named as know your image. The user selects an image from the phone gallery and will know about what all the things that image has in it. The app will display list of all the items in the image. This is shown using a list view. The second part uses walmart api. The user can select any item from the list view and search it on walmart. I have used okhttp library for making service calls. I have also used picasso library for fetching thumbnails from the network. 
+The  Android app is named "Know Your Image". The user selects an image from the phone gallery and will know about what all the things that image has in it. The app will display list of all the items in the image with their probabilities. This is shown using a list view. The second part uses Walmart Search API. The user can select any item from the list view and search it on Walmart. I have used okhttp library for making service calls. I have also used picasso library for fetching thumbnails from the network. 
 
 ### Wireframes: Page 1 
   
@@ -16,7 +16,7 @@ The  Android app is named as know your image. The user selects an image from the
 
 
 ### Home Page : (screen shot 1)
-The home page consists of “Select Image” button . The image can be selected from the mobile gallery. On selection of a image the image is displayed on the page. On selection of image "Predict Image" button is display.
+The home page consists of “Select Image” button . The image can be selected from the mobile gallery. On selection of an image, the image is displayed on the page in an ImageView. On selection of image "Predict Image" button is displayed.
 
 ![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial5_HomePage.png)
 
