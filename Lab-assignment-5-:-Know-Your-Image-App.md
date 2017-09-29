@@ -3,6 +3,10 @@ Created Android Application using Android Studio, Clarifai API, Walmart Search A
 Used wireframes for design.
 
 The  Android app is named "Know Your Image". The user selects an image from the phone gallery and will know about what all the things that image has in it. The app will display list of all the items in the image with their probabilities. This is shown using a list view. The second part uses Walmart Search API. The user can select any item from the list view and search it on Walmart. I have used okhttp library for making service calls. I have also used picasso library for fetching thumbnails from the network. 
+API's Used: 
+
+1) Clarifai API using general model : https://www.clarifai.com/models/general-image-recognition-model/aaa03c23b3724a16a56b629203edc62c
+2) Walmart Search API : https://developer.walmartlabs.com/docs/read/Search_API
 
 ### Wireframes: Page 1 
   
