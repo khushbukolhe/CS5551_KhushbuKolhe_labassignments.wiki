@@ -68,11 +68,12 @@ On this page the when the user enters a query in the search box , its results ar
 
 
 
-The link to source code is:
-https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/tree/master/Lab%205/Source
 
 
 ### Test Case:
 
 ![fifteen wiki pic]
 (https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/TestCase.png)
+
+The link to source code is:
+https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/tree/master/Lab%205/Source
