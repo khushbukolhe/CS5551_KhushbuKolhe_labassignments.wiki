@@ -72,5 +72,6 @@ The link to source code is:
 https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/tree/master/Lab%205/Source
 
 
-
-
+### Test Case:
+![ninthhh wiki pic]
+(https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/TestCase.png)
