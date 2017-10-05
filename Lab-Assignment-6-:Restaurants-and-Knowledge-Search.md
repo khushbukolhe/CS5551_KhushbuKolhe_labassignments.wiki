@@ -34,29 +34,29 @@ API's Used:
 ### Home Page : (screen shot 1)
 The home page consists of  three tabs Home, Restaurants and Search . The allingnment and positioning is different for mobile app and web application . On clicking on those tabs user will be navigated to their respective pages page. The home page consists of two buttons . User can click on the buttons and navigate to those tabs.
 
-![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial5_HomePage.png)
+![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/KhushbuKolhe_FacesAndRestaurants_Home_Mobile.png)
 
 ### Home Page  (screen shot 2) : 
-![fourth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial4_HomePage_GalleryBtnClick.png)
+![fourth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/KhushbuKolhe_FacesAndRestaurants_Home_Web.png)
 
 
 ### Restaurant Page : (screen shot 1)
 On this page users current location is detected and based on current location restaurants in that area displayed. The restaurants along with its name, its address cost for two people is displayed.
 
-![fifth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial4_HomePage_AfterImageSelection.png)
+![fifth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/KhushbuKolhe_FacesAndRestaurants_Restaurants_Mobile.png)
 
 ### Restaurant Page : (screen shot 2) : 
-![sixtg wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial4_HomePage_GalleryBtnClick.png)
+![sixtg wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/KhushbuKolhe_FacesAndRestaurants_Restaurants_Web.png)
 
 
 ### Knowledge Search page:
 On this page the when the user enters a query in the search box , its results are shown in the list. A short description about each description is also given. 
-![seventh wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial4_PredictPage.png)
+![seventh wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/KhushbuKolhe_FacesAndRestaurants_Search_Mobile.png)
 
 ### Knowledge Search page:
 
 
-![sixth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial4_PredicPage_ItemSelected.png)
+![sixth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/KhushbuKolhe_FacesAndRestaurants_Search_Web.png)
 
 
 
