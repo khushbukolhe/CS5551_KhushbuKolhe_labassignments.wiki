@@ -73,5 +73,6 @@ https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/tree/master/L
 
 
 ### Test Case:
-![ninthhh wiki pic]
+
+![fifteen wiki pic]
 (https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/TestCase.png)
