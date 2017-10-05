@@ -4,7 +4,7 @@ Khushbu Kolhe.
 
 Class Id: 20
 
-Created Ionic Application using AngularJS2, Ionic 3.2.0, tomato Api, Knowledge search Google api.
+Created Ionic Application using AngularJS2, Ionic 3.2.0, zomato Api, Knowledge search Google api, Karma Jasmine for unit testing.
 Used wireframes for design.
 
 The main objective of this assignment is to create an ionic application. This application helps to find the nearby  Restaurants in the radius of 10km.For each Restaurant its name, address and cost for two people is displayed. The next page is search page. For any search the the user will be given the list related searches along with its description. For this Knowledge search graph Api is used.
