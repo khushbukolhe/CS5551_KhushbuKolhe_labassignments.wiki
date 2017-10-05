@@ -74,8 +74,7 @@ On this page the when the user enters a query in the search box , its results ar
 
 ![ninth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/TestCase.png)
 
-![fifteen wiki pic]
-(https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/TestCase.png)
+
 
 The link to source code is:
-https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/tree/master/Lab%205/Source
+https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/tree/master/Lab%206/Source
