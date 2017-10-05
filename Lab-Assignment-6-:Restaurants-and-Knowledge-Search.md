@@ -62,7 +62,7 @@ On this page the when the user enters a query in the search box , its results ar
 
 
 
-### Test Case:
+### Test Cases:
 
 ![ninth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/TestCase.png)
 
