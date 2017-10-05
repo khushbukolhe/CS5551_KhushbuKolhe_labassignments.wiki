@@ -13,20 +13,26 @@ API's Used:
 1) Zomato Api : https://developers.zomato.com/api
 2) Knowledge search graph Api : https://developers.google.com/knowledge-graph/
 
-### Wireframes: Login page
+### Wireframes: Home page
   
-![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/Wireframes_HomePage.png)
+![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/wireframe_HomePageMobile.png)
+
+![Firstt wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/wireframe_KnowledgeSearch_web.png)
 
 ### Wireframes: Restaurant Page
-![Sec wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/Wireframes_PredictClarifyPage.png)
+
+![Sec wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/wireframe_RestaurantsMobile.png)
+
+![Secc wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/wireframe_RestaurantsWeb.png)
+
 
 ### Wireframes: Knowledge search page
-![Third wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/Wireframes_WalmartListPage.png)
+![Third wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/wireframe_KnowledgeSearchMobile.png)
 
+![Thirdd wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/wireframe_KnowledgeSearchWeb.png)
 
 ### Home Page : (screen shot 1)
-The home page consists of  three tabs Home, Restaurants and Search . The allingnment and positioning is different for mobile app and web application . On clicking those tabs. On the login the user will be navigated to next page.
-The home page consists of two buttons . User can click on the buttons and navigate to those tabs.
+The home page consists of  three tabs Home, Restaurants and Search . The allingnment and positioning is different for mobile app and web application . On clicking on those tabs user will be navigated to their respective pages page. The home page consists of two buttons . User can click on the buttons and navigate to those tabs.
 
 ![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial5_HomePage.png)
 
@@ -34,12 +40,12 @@ The home page consists of two buttons . User can click on the buttons and naviga
 ![fourth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial4_HomePage_GalleryBtnClick.png)
 
 
-### Restaurant Page : 
+### Restaurant Page : (screen shot 1)
 On this page users current location is detected and based on current location restaurants in that area displayed. The restaurants along with its name, its address cost for two people is displayed.
 
 ![fifth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial4_HomePage_AfterImageSelection.png)
 
-### Restaurant Page :  
+### Restaurant Page : (screen shot 2) : 
 ![sixtg wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial4_HomePage_GalleryBtnClick.png)
 
 
