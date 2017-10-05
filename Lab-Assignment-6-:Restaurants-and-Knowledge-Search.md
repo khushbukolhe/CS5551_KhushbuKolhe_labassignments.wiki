@@ -10,8 +10,8 @@ Used wireframes for design.
 The main objective of this assignment is to create an ionic application. This application helps to find the nearby  Restaurants in the radius of 10km.For each Restaurant its name, address and cost for two people is displayed. The next page is search page. For any search the the user will be given the list related searches along with its description. For this Knowledge search graph Api is used.
 
 API's Used: 
-1) Zomato Api : https://www.clarifai.com/models/general-image-recognition-model/aaa03c23b3724a16a56b629203edc62c
-2) Knowledge search graph Api : https://developer.walmartlabs.com/docs/read/Search_API
+1) Zomato Api : https://developers.zomato.com/api
+2) Knowledge search graph Api : https://developers.google.com/knowledge-graph/
 
 ### Wireframes: Login page
   
