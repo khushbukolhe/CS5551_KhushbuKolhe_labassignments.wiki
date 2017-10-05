@@ -60,14 +60,6 @@ On this page the when the user enters a query in the search box , its results ar
 
 
 
-![eighth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial4_WalmartListPage1.png)
-
-![ninth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/KhushbuKolhe_Tutorial4_WalmartListPage2.png)
-
-
-
-
-
 
 
 ### Test Case:
