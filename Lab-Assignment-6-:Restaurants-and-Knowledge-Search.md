@@ -41,7 +41,7 @@ The home page consists of  three tabs Home, Restaurants and Search . The allingn
 
 
 ### Restaurant Page : (screen shot 1)
-On this page users current location is detected and based on current location restaurants in that area displayed. The restaurants along with its name, its address cost for two people is displayed.
+On this page users current location is detected and based on current location restaurants in that area displayed. The restaurants along with its name, its address and cost for two people is displayed.
 
 ![fifth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/KhushbuKolhe_FacesAndRestaurants_Restaurants_Mobile.png)
 
@@ -64,6 +64,10 @@ On this page the when the user enters a query in the search box , its results ar
 
 ### Task 2 - Test Cases:
 ![ninth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%206/Documentation/TestCase.png)
+
+1. Attempted to test above mentioned scenarios.
+2. Tested search functionality but trying out different inputs. 
+3. Setup Karma for testing.  
 
 
 
