@@ -52,12 +52,10 @@ API's Used:
 
 
 ### Y Slow-Restaurant Page : 
-On this page users current location is detected and based on current location restaurants in that area displayed. The restaurants along with its name, its address cost for two people is displayed.
 ![fifth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%207/Documentation/YSlowRestaurantPage.png)
 
 
 ### Y Slow-Knowledge Search page:
-On this page the when the user enters a query in the search box , its results are shown in the list. A short description about each description is also given. 
 ![seventh wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%207/Documentation/YSlowRestaurantInfoPage.png)
 
 
