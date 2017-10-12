@@ -12,7 +12,7 @@ Extend your application created in Lab tutorial 6 with the following:
 
 *Use Yslow to analyse the performance of all html pages
 
-*Deploy the application on android device
+*Deployed the application on android device
 
 API's Used: 
 1) Zomato Api : https://www.clarifai.com/models/general-image-recognition-model/aaa03c23b3724a16a56b629203edc62c
