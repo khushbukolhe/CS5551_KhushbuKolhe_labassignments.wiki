@@ -62,7 +62,7 @@ On this page the when the user enters a query in the search box , its results ar
 
 
 The link to source code is:
-https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/tree/master/Lab%205/Source
+https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/tree/master/Lab%207/Source
 
 
 
