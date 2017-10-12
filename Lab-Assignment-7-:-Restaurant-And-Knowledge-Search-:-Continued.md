@@ -24,6 +24,7 @@ API's Used:
 ![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%207/Documentation/HomePage.png)
 
 ### Home Page web: Facebook Login Implemented  
+Implemented facebook using cordova plugin on Home Page
 ![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%207/Documentation/FBWeb.png)
 
 ### Home Page web: Facebook Implemented  
@@ -39,6 +40,8 @@ API's Used:
 
 
 ### Restaurant Page - Geolocation Implemented 
+Used Cordova plugin for geolocation on this page.
+
 ![Sec wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%207/Documentation/Restaurant.png)
 
 ###  Code Snippet for Geolocation : 
@@ -49,15 +52,18 @@ API's Used:
 ![Third wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%207/Documentation/KnowledgeSearch.png)
 
 
-### Y Slow-Home Page  
+### Y Slow-Home Page 
+Performance analysis using Y-slow 
 ![fourth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%207/Documentation/YSlowHomePage.png)
 
 
 ### Y Slow-Restaurant Page : 
+Performance analysis using Y-slow 
 ![fifth wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%207/Documentation/YSlowRestaurantPage.png)
 
 
 ### Y Slow-Knowledge Search page:
+Performance analysis using Y-slow 
 ![seventh wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%207/Documentation/YSlowRestaurantInfoPage.png)
 
 
