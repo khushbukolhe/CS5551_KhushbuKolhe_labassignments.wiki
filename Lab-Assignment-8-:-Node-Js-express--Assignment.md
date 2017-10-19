@@ -4,22 +4,20 @@ Khushbu Kolhe.
 
 Class Id: 20
 
-Complete the following tasks
-
 Using Node.js Express Framework, completed the following tasks.
 
-Created a Private REST service that is Mashup of NutritionIX api and Knowledge Search API .
+- Created a Private REST service that is Mashup of NutritionIX api and Knowledge Search API .
 
-Used this web service in the web/mobile/hybrid application.
+- Used this web service in the web/mobile/hybrid application.
 
-Focused on having good UI/UX.
+- Focused on having good UI/UX.
 
 API's Used: 
 1) NutritionIX API  : https://developer.nutritionix.com/
 2) Knowledge search graph Api : https://developer.walmartlabs.com/docs/read/Search_API
 
 
-The user enters the food item in the search box and get the products and details about the  searched food item . These details are fetched by knowledge search api. The details include name , food type and description of the item. On clicking the name NutritionIX API gives out calories, total fat and nutritional information of the searched item.
+The user enters the food item in the search box and gets the products and details about the  searched food item. These details are fetched by knowledge search api. The details include name , food type and description of the item. On clicking the name NutritionIX API gives out calories, total fat and nutritional information of the searched item.
 
 
 
