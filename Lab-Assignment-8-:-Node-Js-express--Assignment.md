@@ -17,7 +17,7 @@ API's Used:
 2) Knowledge search graph Api : https://developer.walmartlabs.com/docs/read/Search_API
 
 
-The user enters the food item in the search box and gets the products and details about the  searched food item. These details are fetched by knowledge search api. The details include name , food type and description of the item. On clicking the name NutritionIX API gives out calories, total fat and nutritional information of the searched item.
+The user enters the food item in the search box and gets the products and details about the  searched food item. These details are fetched by knowledge search api. The details include name , food type and description of the item. On clicking the name of the item , NutritionIX API gives out calories, total fat and nutritional information of the searched item.
 
 
 
