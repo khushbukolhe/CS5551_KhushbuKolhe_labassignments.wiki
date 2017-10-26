@@ -17,13 +17,17 @@ The assignment is CRUD operations performed on Employee Database. It uses NodeJS
 
 
 ### Home Page - Add Employee Details
-              User enters details of the employee in the provided input form and hits “Save Data”. On click of this button details are stored in MongoDB. 
+
+User enters details of the employee in the provided input form and hits “Save Data”. On click of this button details are stored in MongoDB. 
+
 
 ![Sec wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/Wireframes_PredictClarifyPage.png)
 
 
 ### Home Page - Employee Details in MongoDB
-              The saved details of the employee are stored in MongoDB.
+
+The saved details of the employee are stored in MongoDB.
+
 ![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/Wireframes_HomePage.png)
 
 ### Home Page - Read Employee Details
