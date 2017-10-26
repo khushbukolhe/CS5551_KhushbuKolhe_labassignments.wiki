@@ -18,7 +18,7 @@ It uses NodeJS, Express, MongoDB HTML, CSS, AngularJS.
 User enters details of the employee in the provided input form and hits “Save Data”. On click of this button details are stored in MongoDB. 
 
 
-![Sec wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/Wireframes_PredictClarifyPage.png)
+![Sec wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%209/Documentation/EnterDetails.png)
 
 
 ### Home Page - Employee Details in MongoDB
