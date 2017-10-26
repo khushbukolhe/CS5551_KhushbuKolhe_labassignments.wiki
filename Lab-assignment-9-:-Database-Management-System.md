@@ -1,4 +1,4 @@
-#  Employee Database Management Application
+# Database Management Application
 
 Khushbu Kolhe.
 
@@ -41,7 +41,7 @@ After clicking the "Get Details" button the data from MongoDB table is retrieved
 
 ![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%209/Documentation/_GetDetails.png)
 
-### Home Page - Delete Employee Details
+### Home Page - Delete Details
 
 The user selects the "ID" from the details shown and uses it in the “Delete from Datbase” section. On clicking the “Delete” button the product details for that “ID” is removed from the database. 
 
@@ -54,7 +54,7 @@ After Deletion:  On clicking the "Get Details" the entry is no more found in the
 
 ![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%209/Documentation/_Afterdelete.png)
 
-### Home Page - Update Employee Details
+### Home Page - Update Details
 
 The user selects the ‘ID’ from the details shown to the user and adds further details to be edited for the product. On clicking the “Update” button the product details pertaining to the “ID” are updated in the database.
 
