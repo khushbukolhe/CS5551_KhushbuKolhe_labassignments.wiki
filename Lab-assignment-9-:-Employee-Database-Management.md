@@ -27,12 +27,11 @@ The assignment is CRUD operations performed on Employee Database. It uses NodeJS
 ![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/Wireframes_HomePage.png)
 
 ### Home Page - Read Employee Details
-              After clicking the ‘Get Details’ button the data from MongoDB table is retrieved and displayed to the user. 
+              After clicking the "Get Details" button the data from MongoDB table is retrieved and displayed to the user. 
 ![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/Wireframes_HomePage.png)
 
 ### Home Page - Delete Employee Details
-              The user selects the ‘ID’ from the details shown to the user and uses it in the “Delete Employee” section. On clicking the “Delete”
-button the user for that “ID” is removed from the database.
+              The user selects the "ID" from the details shown to the user and uses it in the “Delete Employee” section. On clicking the “Delete” button the user for that “ID” is removed from the database.
 Before Deletion:
 ![First wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%205/Documentations/Wireframes_HomePage.png)
 After Deletion:
