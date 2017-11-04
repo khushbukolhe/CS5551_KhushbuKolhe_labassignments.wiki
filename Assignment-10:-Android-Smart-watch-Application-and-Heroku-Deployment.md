@@ -32,6 +32,8 @@ Part 2 : Deployed the assignment 9 using Heroku. Assignment 9 was the nodejs exp
 
 By making necessary changes in the mongo.js of the nodejs application of assignment 9, deployed assignment 9 on Heroku . Assignment 9 was the CRUD operation for a given search Item. It was done using node.js express and used knowledge search API.
 
+![Sec wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%2010/Documentation/HerokuCommands.png)
+
  ![Sec wiki pic](https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/blob/master/Lab%2010/Documentation/HerokuScreenshot.png)
 
 The Heroku Link is: https://cryptic-anchorage-52811.herokuapp.com/
