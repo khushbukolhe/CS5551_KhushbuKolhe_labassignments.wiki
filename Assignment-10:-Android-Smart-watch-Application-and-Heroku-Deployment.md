@@ -44,7 +44,7 @@ For more about Assignment 9 Plz click on the following Link:
 https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/wiki/Lab-assignment-9-:-Database-Management-System
 
 The link to source code is:
-https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/tree/master/Lab%210/Source
+https://github.com/khushbukolhe/CS5551_KhushbuKolhe_labassignments/tree/master/Lab%2010/Source
 
 
 
